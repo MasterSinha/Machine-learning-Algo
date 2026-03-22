@@ -7,6 +7,9 @@ Original file is located at
     https://colab.research.google.com/drive/1WOoFFMxEUsJKF5p8-qhSnrMK_0papG5U
 """
 
+import utils.http_session
+import utils.transport
+import utils.session
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
